@@ -20,7 +20,6 @@ def main():
     sizes = sorted(set(r["n"] for r in rows))
     procs = sorted(set(r["p"] for r in rows))
 
-    # 1. Время выполнения
     plt.figure(figsize=(7, 5))
     for n in sizes:
         sub = [r for r in rows if r["n"] == n]
@@ -35,7 +34,6 @@ def main():
     plt.savefig("plot1_time.png", dpi=150)
     plt.close()
 
-    # 2. Ускорение
     plt.figure(figsize=(7, 5))
     for n in sizes:
         sub = [r for r in rows if r["n"] == n]
@@ -51,7 +49,6 @@ def main():
     plt.savefig("plot2_speedup.png", dpi=150)
     plt.close()
 
-    # 3. Эффективность
     plt.figure(figsize=(7, 5))
     for n in sizes:
         sub = [r for r in rows if r["n"] == n]
